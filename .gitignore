@@ -1,0 +1,19 @@
+.DS_Store
+
+# Build/test cache
+/bin/
+/dist/
+
+# Local databases and generated artifacts
+stats.db
+stats.db-shm
+stats.db-wal
+stats.csv
+team_lineups.csv
+
+# Local demo files
+*.dem
+
+# Env/local secrets
+.env
+.env.*

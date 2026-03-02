@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS matches (
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	demo_file TEXT NOT NULL UNIQUE,
+	demo_date TEXT,
+	map_name TEXT,
+	server_name TEXT,
+	match_team_1 TEXT,
+	match_team_2 TEXT,
+	match_team_1_norm TEXT,
+	match_team_2_norm TEXT,
+	starting_ct_team TEXT,
+	starting_tr_team TEXT,
+	starting_ct_team_norm TEXT,
+	starting_tr_team_norm TEXT,
+	score_ct INTEGER,
+	score_tr INTEGER,
+	team_1_score_ct INTEGER,
+	team_1_score_tr INTEGER,
+	team_2_score_ct INTEGER,
+	team_2_score_tr INTEGER,
+	demo_hash TEXT
+);
